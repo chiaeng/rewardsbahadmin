@@ -1,0 +1,9 @@
+{
+  "name": "RewardsBah Admin",
+  "short_name": "RewardsBah Admin",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f2ea",
+  "theme_color": "#0f6f67",
+  "description": "Mobile admin approval app for RewardsBah merchants in Sandakan, Sabah."
+}

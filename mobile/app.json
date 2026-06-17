@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "RewardsBah Admin",
+    "slug": "rewardsbah-admin",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F5F6FA"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rewardsbah.admin",
+      "infoPlist": {
+        "LSApplicationQueriesSchemes": ["comgooglemaps"]
+      }
+    },
+    "android": {
+      "package": "com.rewardsbah.admin"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
